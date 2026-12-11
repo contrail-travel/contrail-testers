@@ -35,8 +35,10 @@ Web (the site in the phone's browser)
 
 ## Rules
 - Take a screenshot after EVERY action and look at it before the next one. Number them in order.
-- Never clear app data or reinstall. Never use a real e-mail: use `<persona>+contrailtest@example.com`.
-  Password: `Contrail-Test-2026!`. Birth month and year: any date that makes you 30.
+- Never clear app data or reinstall. Never use a real e-mail: use `delivered+<persona>@resend.dev` (a test inbox
+  that accepts mail; you can't read it). Password: `Contrail-Test-2026!`. Birth month and year: any date that makes you 30.
+  Sign-up then asks for a 6-digit code from that email: you can't get it, so that is expected, not a bug. Go back
+  and continue without an account ("Skip for now") and test the rest as a guest.
 - A blocked step is a finding, not the end of the test. Write it down, then try what a
   real user would: change ONE thing at a time (scroll, go back, another button) until you get through.
 - Before you report that a setting does nothing, leave the screen it changes (back to the
@@ -62,7 +64,7 @@ Web (the site in the phone's browser)
 8. Error and empty states: empty lists, wrong input (an empty trip name, the same stop twice).
 9. Accessibility: when `screen.py` ends with an `accessibility check` line, look at those controls on the
    screenshot. Report each kind once, with the screens where you saw it: minor, unless it stops a task.
-10. Last: Profile, Account, Delete account, and confirm. Report whether it worked (this also cleans up your test account).
+10. Last: Profile, Account. Is it clear what you'd lose as a guest, and how to make an account later?
 
 ## Final report
 Write both files with the Write tool (writing through the shell is blocked).
