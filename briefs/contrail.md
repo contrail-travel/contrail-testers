@@ -39,6 +39,9 @@ Web (the site in the phone's browser)
   that accepts mail; you can't read it). Password: `Contrail-Test-2026!`. Birth month and year: any date that makes you 30.
   Sign-up then asks for a 6-digit code from that email: you can't get it, so that is expected, not a bug. Go back
   and continue without an account ("Skip for now") and test the rest as a guest.
+  EXCEPTION, when your persona has an account ready (the web testers tom, amelie, lena, arjun): don't sign up.
+  Use "Sign in" with that same address and password; it is already confirmed. Then test everything signed in,
+  and do step 10 with Delete account (confirm it), which cleans up.
 - A blocked step is a finding, not the end of the test. Write it down, then try what a
   real user would: change ONE thing at a time (scroll, go back, another button) until you get through.
 - Before you report that a setting does nothing, leave the screen it changes (back to the
@@ -49,6 +52,12 @@ Web (the site in the phone's browser)
 - Budget: about 40 actions, then write the report. Use it: stop earlier only if the app
   crashes twice, or after 4 different attempts on the same blocked step.
 - Write everything under `results/<persona>/`. Nothing else.
+
+## Beyond bugs (report these too, as minor or major)
+Anything a real person would find slow, confusing or pointless: a wait you'd give up on (time Save video and
+any loading, in seconds), a button whose label doesn't say what it does, a screen where you didn't know what to
+do next, wording you had to read twice, more taps than the job needs, a pop-up that interrupted you. Say what
+you expected instead.
 
 ## What to check, in this order
 1. First launch: the opening animation, then sign up with e-mail (not Apple). Does the welcome flow make sense?
@@ -64,7 +73,8 @@ Web (the site in the phone's browser)
 8. Error and empty states: empty lists, wrong input (an empty trip name, the same stop twice).
 9. Accessibility: when `screen.py` ends with an `accessibility check` line, look at those controls on the
    screenshot. Report each kind once, with the screens where you saw it: minor, unless it stops a task.
-10. Last: Profile, Account. Is it clear what you'd lose as a guest, and how to make an account later?
+10. Last: Profile, Account. As a guest: is it clear what you'd lose, and how to make an account later?
+    Signed in: Delete account, and confirm. Did it work, and was it clear?
 
 ## Final report
 Write both files with the Write tool (writing through the shell is blocked).
