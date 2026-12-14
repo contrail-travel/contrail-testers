@@ -39,7 +39,7 @@ Web (the site in the phone's browser)
   that accepts mail; you can't read it). Password: `Contrail-Test-2026!`. Birth month and year: any date that makes you 30.
   Sign-up then asks for a 6-digit code from that email: you can't get it, so that is expected, not a bug. Go back
   and continue without an account ("Skip for now") and test the rest as a guest.
-  EXCEPTION, when your persona has an account ready (the web testers tom, amelie, lena, arjun): don't sign up.
+  EXCEPTION, when your persona has an account ready (the web testers tom, amelie, lena, arjun, nia, diego, sam, aiko): don't sign up.
   Use "Sign in" with that same address and password; it is already confirmed. Then test everything signed in,
   and do step 10 with Delete account (confirm it), which cleans up.
 - A blocked step is a finding, not the end of the test. Write it down, then try what a

@@ -421,6 +421,71 @@
     }
   },
   {
+    "id": "nia",
+    "platform": "web",
+    "profile": "Market trader, 29, an old budget Android phone that is slow and small, patient but drops anything that stalls.",
+    "goal": "Get a first trip on the map and see what it looks like, on a slow phone.",
+    "locale": "en-NG",
+    "geo": [
+      6.5244,
+      3.3792
+    ],
+    "device": {
+      "name": "Moto G4, Chrome (Chromium)",
+      "emulate": "Moto G4",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "diego",
+    "platform": "web",
+    "profile": "Bartender, 31, reads Spanish, narrow Samsung phone in dark mode, scrolls fast with his thumb.",
+    "goal": "Add a recent trip and share it with friends.",
+    "locale": "es-MX",
+    "geo": [
+      19.4326,
+      -99.1332
+    ],
+    "device": {
+      "name": "Galaxy S9+, Chrome (Chromium)",
+      "emulate": "Galaxy S9+",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "sam",
+    "platform": "web",
+    "profile": "Teacher, 41, careful reader, reduced motion on, checks privacy wording before trusting a site.",
+    "goal": "Understand what is kept private and add one trip by hand.",
+    "locale": "en-US",
+    "geo": [
+      41.8781,
+      -87.6298
+    ],
+    "device": {
+      "name": "Pixel 5, Chrome (Chromium)",
+      "emulate": "Pixel 5",
+      "theme": "light",
+      "reduce_motion": true
+    }
+  },
+  {
+    "id": "aiko",
+    "platform": "web",
+    "profile": "Retired engineer, 66, reads Japanese, uses an Android tablet with large fingers and little patience for small buttons.",
+    "goal": "See every trip on the map and look at the passport.",
+    "locale": "ja-JP",
+    "geo": [
+      35.6762,
+      139.6503
+    ],
+    "device": {
+      "name": "Galaxy Tab S4, Chrome (Chromium)",
+      "emulate": "Galaxy Tab S4",
+      "theme": "light"
+    }
+  },
+  {
     "id": "maya",
     "platform": "ios",
     "profile": "Student, 22, saw a 'my 2026 travel recap' reel and wants one of her own for her Instagram story tonight. Impatient, skims text.",
