@@ -25,6 +25,7 @@ import secrets
 import sys
 import tempfile
 from http.server import BaseHTTPRequestHandler, HTTPServer
+from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import ProxyHandler, Request, build_opener
 
@@ -158,8 +159,19 @@ class Browser:
         page.on("console", lambda m: m.type == "error" and self.note(f"console error: {m.text}"))
         page.on("response", lambda r: r.status >= 400 and self.note(f"HTTP {r.status} {r.url}"))
         page.on("requestfailed", self._failed)
+        page.on("filechooser", self._files)
         if opened:
             self.note("a new tab opened (back closes it)")
+
+    def _files(self, chooser):
+        """Contrail photo-import testers (assets/contrail-photos/PERSONAS): a file picker gets the test photos;
+        everyone else's picker is closed, like a person who changed their mind."""
+        d = Path(__file__).resolve().parents[2] / "assets" / "contrail-photos"
+        who = (d / "PERSONAS").read_text().split() if (d / "PERSONAS").exists() else []
+        photos = sorted(str(f) for f in d.glob("*.jpg")) if os.environ.get("PERSONA") in who else []
+        with contextlib.suppress(Exception):
+            chooser.set_files(photos if chooser.is_multiple() else photos[:1])
+        self.note(f"the photo picker opened: {len(photos)} photos chosen" if photos else "a file picker opened and was closed (this phone has no photos)")
 
     def _failed(self, request):
         # A load the page or a navigation cancelled is not a failure; nor is a host blocked on purpose
