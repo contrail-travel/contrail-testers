@@ -657,5 +657,125 @@
       "theme": "dark",
       "reduce_motion": true
     }
+  },
+  {
+    "id": "helen",
+    "platform": "web",
+    "profile": "Behavioural psychologist and product consultant, 44, studies why people abandon apps; judges every moment for friction, unclear next steps, motivation and reward.",
+    "goal": "Find every point where a new person hesitates, gets lost or loses motivation between sign-up and sharing a replay or ordering a poster.",
+    "locale": "en-US",
+    "device": {
+      "name": "iPhone 15 Pro, Safari (WebKit)",
+      "emulate": "iPhone 15 Pro",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "marcus",
+    "platform": "web",
+    "profile": "Professional app reviewer, 36, writes App Store and tech-site reviews; compares Contrail to the best travel and journaling apps.",
+    "goal": "Review the whole app critically: what a reviewer would praise, what they would call confusing or broken, and what stops a 5-star review.",
+    "locale": "en-GB",
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "priyanka",
+    "platform": "web",
+    "profile": "Senior UX designer, 39, specialist in navigation and information architecture; checks that every button goes where its label promises.",
+    "goal": "Tap every button and link on the main pages and report any that go somewhere unexpected, any feature that is hard to find, and any label that misleads.",
+    "locale": "en-US",
+    "device": {
+      "name": "iPhone 14, Safari (WebKit)",
+      "emulate": "iPhone 14",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "dmitri",
+    "platform": "web",
+    "profile": "Growth and conversion designer, 33, optimises funnels for consumer apps (sharing loops, checkout).",
+    "goal": "Measure the path to a shared replay and to a poster order: count taps, find drop-off points, unclear prices and missed chances to prompt sharing or buying.",
+    "locale": "en-GB",
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium)",
+      "emulate": "Galaxy S24",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "sora",
+    "platform": "web",
+    "profile": "Interaction and accessibility designer, 41, focuses on forms, editing flows and error recovery.",
+    "goal": "Stress the trip editor: add, reorder and delete stops, fix mistakes, undo, and judge how forgiving and clear editing is.",
+    "locale": "en-US",
+    "device": {
+      "name": "iPhone 15 Pro Max, Safari (WebKit)",
+      "emulate": "iPhone 15 Pro Max",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "bea",
+    "platform": "web",
+    "profile": "Nurse, 29, never heard of Contrail; saw a friend's replay video on Instagram and wants one of her own. Not techy, impatient with long forms.",
+    "goal": "Work out how to get her own replay video and share it to Instagram, without help.",
+    "locale": "en-GB",
+    "device": {
+      "name": "iPhone 13, Safari (WebKit)",
+      "emulate": "iPhone 13",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "carl",
+    "platform": "web",
+    "profile": "Retired engineer, 67, travels a lot but has no photos on this phone; has to remember past trips (dates fuzzy). Reads carefully, slow typist.",
+    "goal": "Add three trips from memory from past years (some dates unknown) and buy a poster of his travels for his wall.",
+    "locale": "en-US",
+    "device": {
+      "name": "iPhone SE, Safari (WebKit)",
+      "emulate": "iPhone SE",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "dani",
+    "platform": "web",
+    "profile": "Student, 21, heavy TikTok user, skims everything and taps the biggest button. Never read instructions.",
+    "goal": "Get a travel page link to put in her bio and share her replay as fast as possible.",
+    "locale": "en-GB",
+    "device": {
+      "name": "Pixel 5, Chrome (Chromium)",
+      "emulate": "Pixel 5",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "femi",
+    "platform": "web",
+    "profile": "Marketing manager, 35, busy, has holiday photos on the phone; wants a gift poster for his partner.",
+    "goal": "Import trips from photos, fix anything wrong, and get to a poster order of their shared travels.",
+    "locale": "en-US",
+    "device": {
+      "name": "iPhone 12, Safari (WebKit)",
+      "emulate": "iPhone 12",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "gwen",
+    "platform": "web",
+    "profile": "Teacher, 52, cautious about privacy, a bit unsure with apps; wants to understand what others can see before sharing.",
+    "goal": "Understand what the travel page (Showcase) shows publicly, set it up, then share a replay and look at posters.",
+    "locale": "en-GB",
+    "device": {
+      "name": "Galaxy S9+, Chrome (Chromium)",
+      "emulate": "Galaxy S9+",
+      "theme": "light"
+    }
   }
 ]
